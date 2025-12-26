@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".UpdateActivity">
+
+    <TextView
+        android:id="@+id/EditNote"
+        android:layout_width="wrap_content"
+        android:layout_height="78dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="0dp"
+        android:fontFamily="@font/poppins"
+        android:text="Add Note"
+        android:textColor="@color/Orange"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/UpdatesaveButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="6dp"
+        android:background="@color/white"
+        android:src="@drawable/baseline_done_24"
+        app:tint="@color/Orange"
+        tools:ignore="TouchTargetSizeCheck" />
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:id="@+id/UpdateTittleText"
+        android:layout_height="60dp"
+        android:hint="Enter The Tittle"
+        android:textColorHint="@color/Orange"
+        android:padding="12dp"
+        android:textSize="20sp"
+        android:background="@drawable/orange_border"
+        android:layout_marginTop="50dp"
+        android:fontFamily="@font/poppins"
+        android:maxLines="1"
+        />
+
+    <EditText
+        android:id="@+id/UpdateContentText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/UpdateTittleText"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="19dp"
+        android:background="@drawable/orange_border"
+        android:fontFamily="@font/poppins"
+        android:gravity="top"
+        android:padding="12dp"
+        android:textSize="18dp" />
+
+</RelativeLayout>
